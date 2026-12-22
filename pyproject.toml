@@ -17,7 +17,7 @@ gpu = ["torch==2.14.1", "transformers==5.19.0"]
 # Google Cloud Storage backend (IZGE_STORAGE=gcs).
 gcp = ["google-cloud-storage==3.17.0"]
 training = [
-    "mlflow-skinny==3.17.2",
+    "mlflow-skinny==3.18.0",
     "psutil==7.2.2",
 ]
 [tool.uv]
